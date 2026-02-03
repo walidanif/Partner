@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Zéro'Eau - Lavage auto professionnel sans eau à Casablanca, Dar Bouazza et Bouskoura et Mohammedia. Service à domicile rapide et écologique.">
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LKQPYP0EJ4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LKQPYP0EJ4');
+</script>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NT5WFVS6');</script>
+<title>Zéro'Eau - Lavage Auto Sans Eau à Domicile</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        
+        /* --- Reset global --- */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; }
+        body { 
+            background-color: #0f1c2e; 
+            color: white; 
+            position: relative;
+        }
+
+        /* --- IMAGE D'ARRIÈRE-PLAN (PAGE KAMLA) --- */
+        .full-page-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -999;
+            opacity: 0.2;
+            transform: scale(1.2);
+            pointer-events: none;
+        }
+
+
+        .top-header-wrapper {
+            display: flex;
+            width: 100%;
+            height: 60px;
+            align-items: center;
+            background: rgba(15, 28, 46, 0.9);
+        }
+
+        .top-bar-logo {
+            width: 25%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+       
+        }
+
+        .top-bar-logo img {
+            max-height: 90%; 
+            max-width: 90%;  
+            object-fit: contain;
+        }
+
+        .top-bar-text {
+            width: 75%;
+            height: 100%;
+            background-color: #FFC107;
+            color: #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-size: 9px;
+            font-weight: 900;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            padding: 0 10px;
+            clip-path: polygon(20px 0, 100% 0, 100% 100%, 0% 100%);
+        }
+
+        .top-header-wrapper {
+            display: flex;
+            width: 100%;
+            height: 60px;
+            align-items: center;
+            background: rgba(15, 28, 46, 0.9); /* Ta couleur actuelle */
+            
+            /* --- AJOUTS POUR LE FIXER --- */
+            position: fixed; 
+            top: 0;         
+            left: 0;        
+            z-index: 999;   
+            backdrop-filter: blur(5px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3); 
+        }
+
+        /* --- Hero Section --- */
+        .hero-section { position: relative; height: 100vh; min-height: 600px; display: flex; justify-content: center; align-items: center; text-align: center; overflow: hidden; }
+        .hero-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+        .overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to bottom, rgba(15, 28, 46, 0.7), rgba(15, 28, 46, 0.4), rgba(15, 28, 46, 0.1)); z-index: -1; }
+        .hero-content { padding: 20px; max-width: 800px; z-index: 1; margin-top: -50px; }
+        
+        h1 { font-size: 2.5rem; font-weight: 800; text-transform: uppercase; line-height: 1.2; margin-bottom: 15px; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }
+        .text-yellow { color: #FFC107; }
+        .sub-text { font-size: 1rem; margin-bottom: 30px; color: #e0e0e0; }
+
+      
+        .action-buttons {
+            display: flex;
+            gap: 10px;              
+            justify-content: center;
+            align-items: stretch;
+            margin-bottom: 20px;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn-action {
+            flex: 1;                
+            padding: 12px 5px;      
+            font-weight: 800;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 0.8rem;
+            cursor: pointer;
+            border: none;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            transition: transform 0.2s;
+            line-height: 1.2;
+        }
+
+        .btn-action i { font-size: 1.2rem; margin-bottom: 2px; }
+        .btn-action:active { transform: scale(0.95); }
+
+        .btn-reserver { background: linear-gradient(90deg, #FFC107, #FFB300); color: #000; box-shadow: 0 4px 10px rgba(255, 193, 7, 0.3); }
+        .btn-tarifs { background: rgba(255, 255, 255, 0.1); border: 1px solid #FFC107; color: #FFC107; }
+        .btn-phone { background: white; color: #0f1c2e; }
+
+        /* --- Timing Boxes --- */
+        .timing-options { display: flex; gap: 10px; justify-content: center; margin-bottom: 25px; width: 100%; max-width: 600px; margin-left: auto; margin-right: auto; }
+        .timing-box { flex: 1; background: rgba(0, 0, 0, 0.6); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 6px; padding: 8px 5px; text-align: center; font-size: 0.75rem; font-weight: 700; color: #fff; display: flex; align-items: center; justify-content: center; gap: 6px; white-space: nowrap; }
+        .badge-icon { color: #FFC107; font-size: 0.9rem; }
+
+        /* --- Features --- */
+        .features { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; padding: 0 15px; }
+        .features p { margin: 0; font-size: 1.1rem; font-weight: 500; }
+        .features i { color: #FFC107; margin-right: 8px; }
+        .price { color: #FFC107; font-weight: 700; }
+
+        .social-proof { text-align: center; padding: 20px; font-size: 1.1rem; font-weight: 600; }
+
+   
+        .testimonials-section { padding-top: 20px; padding-bottom: 50px; background-color: transparent; text-align: center; overflow: hidden; }
+        .section-title { font-size: 1.8rem; font-weight: 800; margin-bottom: 40px; color: white; text-transform: uppercase; padding: 0 20px; }
+        .reviews-container { width: 100%; position: relative; overflow: hidden; }
+        .reviews-track { display: flex; gap: 20px; width: max-content; animation: scroll 30s linear infinite; }
+        .reviews-track:hover { animation-play-state: paused; }
+        @keyframes scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+        .review-card { min-width: 300px; max-width: 300px; background: rgba(15, 28, 46, 0.7); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 15px; padding: 25px; text-align: left; display: flex; flex-direction: column; justify-content: space-between; backdrop-filter: blur(5px); }
+        .stars { color: #FFC107; margin-bottom: 15px; }
+        .review-text { font-size: 0.95rem; line-height: 1.5; color: #e0e0e0; font-style: italic; margin-bottom: 20px; }
+        .client-info { display: flex; align-items: center; gap: 10px; margin-top: auto; }
+        .avatar { width: 40px; height: 40px; background: linear-gradient(135deg, #FFC107, #FF9800); color: #000; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; }
+
+        /* --- Footer CTA --- */
+        .footer-cta { text-align: center; padding: 30px 20px; background: linear-gradient(to top, rgba(15,28,46,0.9), transparent); }
+        .cta-button { display: inline-block; background: linear-gradient(90deg, #FFC107, #FFB300); color: #000; padding: 15px 30px; font-weight: 700; text-decoration: none; border-radius: 5px; font-size: 1.1rem; box-shadow: 0 4px 15px rgba(255, 193, 7, 0.4); }
+
+        /* --- Modal Popup --- */
+        .modal-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.85); z-index: 9999; justify-content: center; align-items: center; padding: 20px; backdrop-filter: blur(5px); }
+        .modal-content { background: #1b263b; padding: 20px; border-radius: 15px; width: 100%; max-width: 400px; text-align: center; position: relative; border: 1px solid #FFC107; animation: zoomIn 0.3s ease; }
+        .modal-content h3 { color: #FFC107; margin-bottom: 15px; }
+        .tarif-img { width: auto; max-width: 100%; height: auto; max-height: 300px; border-radius: 8px; margin-bottom: 15px; object-fit: contain; display: block; margin-left: auto; margin-right: auto; }
+        .close-btn { position: absolute; top: 10px; right: 15px; color: white; font-size: 2rem; cursor: pointer; }
+        .cta-modal { display: block; background: #FFC107; color: black; padding: 12px; border-radius: 8px; text-decoration: none; font-weight: bold; }
+        @keyframes zoomIn { from { transform: scale(0.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 30px;
+            right: 25px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 35px;
+            box-shadow: 2px 2px 3px #1a1a1a;
+            z-index: 1000; /* Assez haut, mais en dessous du modal (9999) */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            animation: pulse-green 2s infinite;
+        }
+
+        .whatsapp-float:hover {
+            background-color: #128C7E;
+            transform: scale(1.1);
+        }
+
+        @keyframes pulse-green {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(37, 211, 102, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        /* --- RESPONSIVE MOBILE --- */
+        @media (max-width: 768px) {
+            h1 { font-size: 1.5rem; }
+            .hero-section { height: auto; padding-top: 50px; padding-bottom: 50px; }
+            .action-buttons { gap: 6px; }
+            .btn-action { padding: 8px 2px; font-size: 9px; height: auto; }
+            .btn-action i { font-size: 14px; }
+            .timing-options { gap: 6px; }
+            .timing-box { font-size: 0.65rem; padding: 6px 2px; }
+            .gallery-grid { display: flex !important; flex-direction: row !important; flex-wrap: nowrap !important; gap: 5px; justify-content: center; }
+            .gallery-card { width: 32% !important; max-width: none; height: 200px; flex-shrink: 0; }
+            .gallery-card .label { font-size: 0.6rem; padding: 4px 8px; top: 8px; left: 8px; }
+            .reviews-track { animation: scroll 20s linear infinite; }
+            .review-card { min-width: 280px; }
+            .top-bar-text { font-size: 8px; }
+            
+            /* Ajustement bouton WhatsApp mobile */
+            .whatsapp-float { width: 50px; height: 50px; font-size: 28px; bottom: 20px; right: 20px; }
+        }
+    </style>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-LKQPYP0EJ4"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<img src="Gemini_Generated_Image_mtpgk2mtpgk2mtpg.webp" alt="Background Texture Zéro'Eau" class="full-page-bg" loading="lazy">
+
+    <div class="top-header-wrapper">
+        <div class="top-bar-logo">
+            <img src="photo_5992237543186959243_y-removebg-preview-removebg-preview.webp" alt="Logo Zéro'Eau Lavage Sans Eau">
+        </div>
+        <div class="top-bar-text">
+            <p style="color: #fff;">+3500 Lavages effectués | +50000 Litres d'eau économisés | 99% Clients satisfaits</p>
+        </div>
+    </div>
+
+    <header class="hero-section">
+        <img src="Gemini_Generated_Image_mtpgk2mtpgk2mtpg.webp" alt="Lavage auto professionnel sans eau" class="hero-bg" fetchpriority="high"> 
+        <div class="overlay"></div>
+
+        <div class="hero-content"> <br> <br><br>
+            <h1>LAVAGE AUTO<br> <span class="text-yellow"> SANS EAU,</span> CHEZ VOUS <br> À partir de <span class="price" style="color: #f1c40f;">60 DH</span> </h1>
+            <p class="sub-text">Un lavage professionnel, sans une goutte d'eau,<br>directement là où votre voiture est stationnée.</p>
+
+            <div class="action-buttons">
+                <a href="https://api.whatsapp.com/send/?phone=212604203076&text=Bonjour%2C+je+veux+r%C3%A9server+un+lavage+sans+eau+avec+ZERO%27EAU&type=phone_number&app_absent=0" class="btn-action btn-reserver" style="background-color: #FFC107;" aria-label="Réserver sur WhatsApp">
+    <i class="fab fa-whatsapp"></i> <span>RÉSERVER</span>
+</a>
+                <button onclick="openTarifs()" class="btn-action btn-tarifs"  aria-label="Voir les tarifs">
+                    <i class="fas fa-tags"></i> <span>NOS TARIFS</span>
+                </button>
+                
+                <a href="https://wash.zeroeau.com/partenaire" class="btn-action btn-phone" aria-label="Visiter le site web" style="background-color: #FFC107; text-decoration: none; color: #0f1c2e;">
+                    <i class="fas fa-globe"></i> <span>SITE WEB</span>
+                </a>
+                
+            </div>
+           <div class="features">
+    <p>
+        <i class="fas fa-map-marker-alt" style="font-size: medium; text-align: center; color: #f1c40f;"></i> 
+        Casablanca – Dar bouazza – Bouskoura – Mohammedia.
+      
+    </p> 
+    
+    
+
+</div> <br>
+
+
+            <div class="timing-options">
+                <div class="timing-box" ><i class="fas fa-check-circle badge-icon"></i> Maintenant</div>
+                <div class="timing-box" ><i class="fas fa-check-circle badge-icon"></i> Cette semaine</div>
+                <div class="timing-box" ><i class="fas fa-check-circle badge-icon"></i> Plus tard</div>
+            </div>
+ <a href="https://api.whatsapp.com/send/?phone=212604203076&text=Bonjour%2C+je+veux+r%C3%A9server+un+lavage+sans+eau+avec+ZERO%27EAU&type=phone_number&app_absent=0" class="cta-button" style="padding: 10px 20px; font-size: 14px; margin-top: 0; display: inline-flex; align-items: center; gap: 8px;" aria-label="Confirmer mon créneau">
+    <i class="fab fa-whatsapp" style="font-size: 18px; color: #1b263b;"></i> CONFIRMER MON CRÉNEAU !
+</a> 
+  <div class="features" style="flex-direction: column; align-items: center; gap: 10px;">
+          <br>    <p><i class="fas fa-check"></i> Sans eau • Sans déplacement • Sans contrainte</p>
+   
+ 
+</div>
+        </div>
+    </header>
+
+    <section class="social-proof">
+        <p>Plus de <span class="text-yellow">1 000 clients satisfaits</span> ont fait confiance à Zéro'Eau</p>
+    </section>
+
+  <section class="gallery-section">
+        <div class="gallery-container" id="gallerySlider">
+            <div class="gallery-card">
+                <span class="label">AVANT</span>
+                <video muted loop playsinline autoplay poster="avant-poster.jpg">
+                    <source src="avant.mp4" type="video/mp4">
+                </video>
+            </div>
+              <div class="gallery-card">
+                <span class="label">PENDANT</span>
+                <video muted loop playsinline autoplay poster="pendant-poster.jpg">
+                    <source src="pendant.mp4" type="video/mp4">
+                </video>
+            </div>
+
+
+
+          
+  <div class="gallery-card">
+                <span class="label">ÀPRES</span>
+                <video muted loop playsinline autoplay poster="apres-poster.jpg">
+                    <source src="apres.mp4" type="video/mp4">
+                </video>
+            </div>
+          
+
+            <div class="gallery-card">
+                <span class="label">AVANT/ÀPRES</span>
+                <img src="590984768_17856451872575251_4056513165007141274_n.webp" alt="Nettoyage intérieur" loading="lazy">
+            </div>
+             <div class="gallery-card">
+                <span class="label">AVANT/ÀPRES</span>
+                <img src="WhatsApp Image 2026-01-21 at 15.51.16 (1).webp" alt="Nettoyage intérieur" loading="lazy">
+            </div>
+            <div class="gallery-card">
+                <span class="label">AVANT/ÀPRES</span>
+                <img src="photo_6032702697825307775_y.webp" alt="Nettoyage intérieur" loading="lazy">
+            </div>
+
+          
+        </div>
+    </section>
+    <style>
+
+.gallery-card::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(to bottom, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.7) 100%);
+    z-index: 1;
+    pointer-events: none;
+}
+
+
+.gallery-card .label {
+    z-index: 2; 
+    background: rgba(255, 193, 7, 0.95); /* Jaune un peu plus vif pour trancher */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+
+
+.gallery-card:hover::after {
+    background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.8) 100%);
+    transition: background 0.3s ease;
+}
+    
+    
+
+        .gallery-section { 
+            padding: 40px 0; 
+            overflow: hidden;
+        }
+
+        .gallery-container {
+            display: flex;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            gap: 15px;
+            padding: 0 20px 20px 20px;
+            scrollbar-width: none; /* Cache la scrollbar sur Firefox */
+        }
+
+        .gallery-container::-webkit-scrollbar {
+            display: none; /* Cache la scrollbar sur Chrome/Safari */
+        }
+
+        .gallery-card { 
+            position: relative; 
+            min-width: 280px; /* Largeur sur Desktop */
+            height: 500px; 
+            border-radius: 20px; 
+            overflow: hidden; 
+            box-shadow: 0 10px 20px rgba(0,0,0,0.4); 
+            background: #000; 
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            scroll-snap-align: center;
+            flex-shrink: 0;
+        }
+
+        .gallery-card video, .gallery-card img { 
+            width: 100%; 
+            height: 100%; 
+            object-fit: cover; 
+            display: block; 
+        }
+
+        .gallery-card .label { 
+            position: absolute; 
+            top: 15px; 
+            left: 15px; 
+            background: rgba(255, 193, 7, 0.9); 
+            color: #000; 
+            padding: 6px 14px; 
+            border-radius: 20px; 
+            font-size: 0.75rem; 
+            font-weight: 800; 
+            z-index: 2; 
+            text-transform: uppercase; 
+        }
+
+   
+        @media (max-width: 768px) {
+            .gallery-card { 
+                min-width: 40vw; /* On voit un bout de la photo suivante */
+                height: 300px; 
+            }
+        }</style>
+
+    <section class="testimonials-section">
+        <h2 class="section-title">LES AVIS DE NOS <span class="text-yellow">CLIENTS</span></h2>
+        <div class="reviews-container">
+            <div class="reviews-track">
+                <div class="review-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="review-text">"Lavage impeccable  Voiture rendue parfaitement propre."</p>
+                    <div class="client-info"><div class="avatar">Z</div><span class="name">Zoubida ELK</span></div>
+                </div>
+                <div class="review-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                    <p class="review-text">"Je recommande vivement. Professionnelle et rapide."</p>
+                    <div class="client-info"><div class="avatar">S</div><span class="name">Samar Shawish</span></div>
+                </div>
+                <div class="review-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="review-text">"Lavage impeccable  Voiture rendue parfaitement propre."</p>
+                    <div class="client-info"><div class="avatar">Z</div><span class="name">Zoubida ELK</span></div>
+                </div>
+                <div class="review-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                    <p class="review-text">"Je recommande vivement. Professionnelle et rapide."</p>
+                    <div class="client-info"><div class="avatar">S</div><span class="name">Samar Shawish</span></div>
+                </div>
+                <div class="review-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="review-text">"Meilleurs service de nettoyage automobile à Casablanca avec des agents techniciens professionnels,surtout sans eau"</p>
+                    <div class="client-info"><div class="avatar">Z</div><span class="name">
+Yaovi Pakoudjare</span></div>
+                </div>
+
+                 <div class="review-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="review-text">"Abobacar était au petit soin ! Merci pour le bon boulot !"</p>
+                    <div class="client-info"><div class="avatar">Z</div><span class="name">
+Ghita Kharbouche</span></div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="review-text">"Amazing and fast service eco friendly and convenient I highly recommend grand merci à monsieur Pako"</p>
+                    <div class="client-info"><div class="avatar">Z</div><span class="name">
+dita wine</span></div>
+                </div>
+
+                
+            </div>
+        </div>
+    </section>
+
+    <div class="footer-cta">
+        <p>Plus de <strong>1 000 clients satisfaits</strong> ont fait confiance à Zéro'Eau</p> <br>
+        <a href="https://api.whatsapp.com/send/?phone=212604203076&text=Bonjour%2C+je+veux+r%C3%A9server+un+lavage+sans+eau+avec+ZERO%27EAU&type=phone_number&app_absent=0" class="cta-button" aria-label="Réserver maintenant sur WhatsApp">RÉSERVER MAINTENANT <i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <a href="https://api.whatsapp.com/send/?phone=212604203076&text=Bonjour%2C+je+veux+r%C3%A9server+un+lavage+sans+eau+avec+ZERO%27EAU&type=phone_number&app_absent=0" class="whatsapp-float" target="_blank" aria-label="Chat WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <div id="tarifsModal" class="modal-overlay" onclick="closeTarifs(event)">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeTarifs(event)" aria-label="Fermer">&times;</span>
+            <h3>NOS TARIFS</h3>
+            <img src="tarifs.jpg" alt="Liste des Prix Zéro'Eau" class="tarif-img" loading="lazy"> <br><br>
+            <a href="https://api.whatsapp.com/send/?phone=212604203076&text=Bonjour%2C+je+veux+r%C3%A9server+un+lavage+sans+eau+avec+ZERO%27EAU&type=phone_number&app_absent=0" class="cta-modal">COMMANDER MAINTENANT</a>
+        </div>
+    </div>
+
+    <script>
+
+        const videos = document.querySelectorAll('video');
+        videos.forEach(video => {
+            video.play().catch(() => { /* Handle auto-play block */ });
+        });
+
+        function openTarifs() { document.getElementById('tarifsModal').style.display = 'flex'; }
+        function closeTarifs(e) { if (e.target === document.getElementById('tarifsModal') || e.target.classList.contains('close-btn')) { document.getElementById('tarifsModal').style.display = 'none'; } }
+        
+    </script>
+</body>
+</html>
